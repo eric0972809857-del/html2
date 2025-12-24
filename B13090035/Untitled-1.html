@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <title>原神 Genshin Impact</title>
+
+    <!-- FlexSlider -->
+    <link rel="stylesheet" href="https://cdn.bootcss.com/flexslider/2.6.3/flexslider.min.css">
+    <script src="https://cdn.bootcss.com/jquery/2.2.2/jquery.min.js"></script>
+    <script src="https://cdn.bootcss.com/flexslider/2.6.3/jquery.flexslider-min.js"></script>
+
+    <script>
+        $(window).load(function () {
+            $('.flexslider').flexslider({
+                animation: "fade",
+                slideshowSpeed: 4000
+            });
+        });
+    </script>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Microsoft JhengHei", sans-serif;
+            background-color: #0b0e17;
+            color: white;
+        }
+
+        /* ===== 頁首 ===== */
+        header {
+            height: 80px;
+            background-color: rgba(0, 0, 0, 0.85);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        header h1 {
+            color: #f5d76e;
+            margin: 0;
+        }
+
+        /* ===== 導覽列 ===== */
+        nav {
+            height: 60px;
+            background-color: #14192d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .nav-item {
+            position: relative;
+            cursor: pointer;
+        }
+
+        .nav-item:hover {
+            color: #f5d76e;
+        }
+
+        .nav-item ul {
+            display: none;
+            position: absolute;
+            top: 60px;
+            background-color: #1c223a;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            min-width: 120px;
+        }
+
+        .nav-item:hover ul {
+            display: block;
+        }
+
+        .nav-item ul li {
+            padding: 10px;
+        }
+
+        .nav-item ul li:hover {
+            background-color: #f5d76e;
+        }
+
+        .nav-item ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .nav-item ul li:hover a {
+            color: black;
+        }
+
+        /* ===== 圖片輪播（已縮小） ===== */
+        .flexslider img {
+            width: 100%;
+            height: 50vh;       /* 原 80vh → 縮小 */
+            object-fit: cover;
+        }
+
+        /* ===== 區塊 ===== */
+        section {
+            padding: 80px 150px;
+        }
+
+        section h2 {
+            color: #f5d76e;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        #content p {
+            text-align: center;
+            line-height: 2;
+        }
+
+        /* ===== 角色圖片（已縮小） ===== */
+        #characters {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+        }
+
+        .card {
+            width: 180px;   /* 原 220px → 縮小 */
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        /* ===== 資料 ===== */
+        #data ul {
+            max-width: 600px;
+            margin: auto;
+            line-height: 2;
+        }
+
+        /* ===== 頁尾 ===== */
+        footer {
+            background-color: black;
+            padding: 20px;
+            text-align: center;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>原神 Genshin Impact</h1>
+    </header>
+
+    <nav>
+        <div class="nav-item">首頁</div>
+        <div class="nav-item">遊戲介紹</div>
+        <div class="nav-item">角色
+            <ul>
+                <li><a href="#">胡桃</a></li>
+                <li><a href="#">芙寧娜</a></li>
+                <li><a href="#">艾莉絲</a></li>
+            </ul>
+        </div>
+        <div class="nav-item">資料</div>
+    </nav>
+
+    <!-- 圖片輪播 -->
+    <div class="flexslider">
+        <ul class="slides">
+            <li>
+                <img src="images/c47865b72a2980fa05dad2523ccbfdb4_8511939535653436534.jpg">
+            </li>
+            <li>
+                <img src="images/f3453a570ceebf4ae3aa475ff90c912e.jpg">
+            </li>
+            <li>
+                <img src="images/a7b01faf818d64efb2d7c2542e7784cc_5665336795681301210.webp">
+            </li>
+        </ul>
+    </div>
+
+    <section id="content">
+        <h2>遊戲內容</h2>
+        <p>
+            《原神》是一款開放世界角色扮演遊戲，<br>
+            玩家將在提瓦特大陸中自由探索，<br>
+            體驗元素戰鬥、角色故事與壯闊世界觀。
+        </p>
+    </section>
+
+    <section>
+        <h2>角色介紹</h2>
+        <div id="characters">
+
+            <div class="card">
+                <img src="images/c47865b72a2980fa05dad2523ccbfdb4_8511939535653436534.jpg">
+                <p>芙寧娜</p>
+            </div>
+
+            <div class="card">
+                <img src="images/f3453a570ceebf4ae3aa475ff90c912e.jpg">
+                <p>艾莉絲</p>
+            </div>
+
+            <div class="card">
+                <img src="images/a7b01faf818d64efb2d7c2542e7784cc_5665336795681301210.webp">
+                <p>胡桃</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="data">
+        <h2>遊戲資料</h2>
+        <ul>
+            <li>遊戲名稱：原神（Genshin Impact）</li>
+            <li>開發公司：HoYoverse</li>
+            <li>遊戲類型：開放世界角色扮演</li>
+            <li>支援平台：PC / Mobile / PlayStation</li>
+        </ul>
+    </section>
+
+    <footer>
+        © HoYoverse 原神｜本網站僅供學術作業使用
+    </footer>
+
+</body>
+</html>
